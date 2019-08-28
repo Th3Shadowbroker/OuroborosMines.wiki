@@ -1,3 +1,3 @@
 Welcome to the OuroborosMines wiki!
 
-Table of content
+Select a topic from the right -->
