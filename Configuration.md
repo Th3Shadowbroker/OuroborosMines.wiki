@@ -1,0 +1,56 @@
+This page describes OMs configuration file. When opening the config file for the first time, you might have recognized the header of the configuration file is starting with something like `# OuroborosMinesv1.0.0-SNAPSHOT`. This is just an information on the version of OM that generated the configuration file.
+
+## Default
+Key: `default`
+
+Description: When true every region will be handled as mine unless defined otherwise. This options is not recommended for the most cases and might affect the servers performance, as OM has to process every block change in detail.
+
+## Chat
+### Prefix
+Key: `chat.prefix`
+
+Description: This option defines the prefix used in player messages.
+
+## Materials
+Key: `materials`
+
+The materials section contains the definitions of mineable materials. These definitions are structured as follows:
+```
+stone: <-- The key represents the mined material.
+  replacements: <-- The replacements-list contains every material that will could replace the mined material.
+    -cobblestone_block <-- In this case stone can be replaced with cobblestone-blocks.
+  cooldown: 10 <-- The cooldown (in seconds) defines the time for the mined block to respawn.
+```
+by default the configuration looks like this:
+```
+materials:
+  stone:
+    replacements:
+      - cobblestone
+    cooldown: 10
+
+  coal_ore:
+    replacements:
+      - stone
+    cooldown: 20
+
+  gold_ore:
+    replacements:
+      - stone
+    cooldown: 30
+
+  iron_ore:
+    replacements:
+      - stone
+    cooldown:  40
+
+  emerald_ore:
+    replacements:
+      - stone
+    cooldown: 50
+
+  diamond_ore:
+    replacements:
+      - stone
+    cooldown: 120
+```
