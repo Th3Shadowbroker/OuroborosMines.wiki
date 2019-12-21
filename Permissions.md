@@ -1,0 +1,5 @@
+| Command | Permission | Default |
+| ------- | ---------- |
+| /om | ouroboros.mines.command.info | true |
+| /om reload | ouroboros.mines.command.reload | op |
+| /om customize | ouroboros.mines.command.customize | op |
