@@ -3,6 +3,7 @@ A region-configuration is a configuration that allowes you to customize a single
 To create a new region-configuration, you just need to stand within the region you want to customize and type `/om customize`. After using the command a new file within the regions directory (which is located within the plugin's directory) will be generated. This directory uses the world structure of the server, which means, that when you create a new configuration, it will be located in 'OuroborosMines/regions/world/region'.
 
 ## Setting everything up
+**After you set everything up and saved, you don't need to restart your server. Just use `/om reload`**
 By default, the configuration from the main config (config.yml) will be copied into the newly created region-configuration. A newly region-configuration should look like this:
 ```yml
 inherit: false
