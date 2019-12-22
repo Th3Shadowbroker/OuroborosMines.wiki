@@ -15,14 +15,14 @@ Description: This option defines the prefix used in player messages.
 Key: `materials`
 
 The materials section contains the definitions of mineable materials. These definitions are structured as follows:
-```
+```yml
 stone: <-- The key represents the mined material.
   replacements: <-- The replacements-list contains every material that will could replace the mined material.
     -cobblestone_block <-- In this case stone can be replaced with cobblestone-blocks.
   cooldown: 10 <-- The cooldown (in seconds) defines the time for the mined block to respawn.
 ```
 by default the configuration looks like this:
-```
+```yml
 materials:
   stone:
     replacements:
