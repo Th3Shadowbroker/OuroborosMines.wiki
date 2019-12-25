@@ -56,7 +56,7 @@ materials:
 ```
 
 ### Additional customizations
-####Randomizing cooldowns:
+#### Randomizing cooldowns:
 Cooldowns can be randomized. Just use a range as cooldown. A cooldown with the value of "10-60" will generate
 a random cooldown between ten and 60 seconds.
 #### Rich deposits:
