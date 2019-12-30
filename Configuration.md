@@ -61,7 +61,8 @@ Cooldowns can be randomized. Just use a range as cooldown. A cooldown with the v
 a random cooldown between ten and 60 seconds.
 #### Rich deposits:
 To make mining even more interesting it is possible to give regular ores a small chance to replace themselves withtheir own material. You can do so by adding the `rich-chance` and `rich-amount` property to a material defined in the configuration.
-This property accepts doubles as type, which means you're allowed to use frictional digits.
+The property `rich-chance` accepts doubles as type, which means you're allowed to use frictional digits.
+The property `rich-amount` accepts ranges, as well as single numbers as value with the first one being the minimum and the second one as maximum. If only one number is given, it will be used as fixed amount.
 This is an example on how to use both of these customizations:
 ```yml
   gold_ore:
@@ -69,6 +70,6 @@ This is an example on how to use both of these customizations:
       - stone
     cooldown: 30-45
     rich-chance: 5
-    rich-amount: 2
+    rich-amount: 2-4
 ```
-This exmaple shows a gold-ore configuration with a cooldown between 30 and 45 seconds and a chance of 5% of getting replaced by its original material with an amount of 2 meaning it can be mined twice before it's respawning.
+This exmaple shows a gold-ore configuration with a cooldown between 30 and 45 seconds and a chance of 5% of getting replaced by its original material with an amount of 2-4 meaning it can be mined betwenn two and four times, before it's respawning.
