@@ -11,6 +11,24 @@ Key: `chat.prefix`
 
 Description: This option defines the prefix used in player messages.
 
+### Messages
+Key: `chat.messages`
+
+Description: This key contains the message templates used by the plugin.
+
+Values:
+```yml
+consoleOnly: "&cThis command can not be executed from console!"
+unrecognizedArgument: "&cUnrecognized argument"
+regionCustomize: "&2A new configuration file for &b%region%&2 has been created!"
+regionAlreadyCustomized: "&cThere's already a configuration file for this region!"
+regionNotFound: "&cNo region found at your position!"
+reloadingConfig: "&2Reloading configuration..."
+reloadingRegionConfigurations: "&2Reloading region-configurations..."
+reloadedRegionConfigurations: "&2Loaded %count% region-specific configurations"
+depositDiscovered: "&2You've discovered an &e%material%&2 deposit!"
+```
+
 ## Materials
 Key: `materials`
 
@@ -73,3 +91,28 @@ This is an example on how to use both of these customizations:
     rich-amount: 2-4
 ```
 This exmaple shows a gold-ore configuration with a cooldown between 30 and 45 seconds and a chance of 5% of getting replaced by its original material with an amount of 2-4 meaning it can be mined betwenn two and four times, before it's respawning.
+#### Play effects
+If you want to add effects to improve your server's user experience, you can use the effects section in the configuration. This section is not required an therefore will not be patched into the confiuration file if you used an older version than 1.3.0 before.
+
+The effects section is structured as follows:
+```yml
+effects:
+  deposit_discovered:
+    sound: entity_player_levelup
+    sound-volume: 1
+    sound-pitch: 0
+```
+The example above shows a configuration for the `deposit_discovered` event that plays the `entity_player_levelup` sound with the `sound-volume` of 1, which is equal to 100% (0.25 = 25%, 0.1 = 10% and so on...) and the pitch of 0.
+
+**Key** | **Description** | **Type** | **Default**
+--- | ----------- | ---- | -------
+`sound`  | The name of the sound. A list of sounds can be found [here](https://www.spigotmc.org/wiki/cc-sounds-list/) | String/Enum | None
+`sound-volume` | The volume this sound is played with. | Float | 1
+`sound-pitch` | The pitch this sound is played with. | Float | 0
+
+##### Supported events
+This list contains all supported events. The names used in the configuration are **not** case sensitive.
+
+Name | Description
+---- | -----------
+`DEPOSIT_DISCOVERED` | This event is triggered when a player discovered a [rich-deposit](#rich-deposits).
