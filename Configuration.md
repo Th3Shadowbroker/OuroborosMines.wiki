@@ -140,6 +140,13 @@ effects:
 `particle-size` | The size of the spawned particles (**only supported by redstone!**) | Float | 1
 `particle-pattern` | The pattern in which the particles are spawned. | Pattern (center or border) | center
 
+##### Particle-patterns
+The plugin supports 2 `particle-pattern`s:
+
+**center**: *The particles are spawned in the exact center of the block.*
+
+**borders**: *The particles are spawned alongside the blocks borders.*
+
 ##### Supported events
 This list contains all supported events. The names used in the configuration are **not** case sensitive.
 
