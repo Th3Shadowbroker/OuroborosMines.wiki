@@ -138,7 +138,7 @@ effects:
 `particle-amount` | The amount of particles that should be spawned. (Multiplied when `particle-pattern` is set to borders). | Integer | 5
 `particle-color` | The color of the spawned particles defined by 3 sub-properties (r,g and b) (**only supported by redstone!**) | Section with integer properties (r, g and b) | 0
 `particle-size` | The size of the spawned particles (**only supported by redstone!**) | Float | 1
-`particle-pattern` | The pattern in which the particles are spawned. | Pattern (center or border) | center
+`particle-pattern` | The pattern in which the particles are spawned. | Pattern (center or borders) | center
 
 ##### Particle-patterns
 The plugin supports 2 `particle-pattern`s:
