@@ -110,6 +110,36 @@ The example above shows a configuration for the `deposit_discovered` event that 
 `sound-volume` | The volume this sound is played with. | Float | 1
 `sound-pitch` | The pitch this sound is played with. | Float | 0
 
+##### Add particle effects
+You can also add particle effects to an event. The following example shows a configuration that plays a totem effect from the blocks center with an amount of 10 particles. **You can combine particle and sound effects in one single definition!**
+```yml
+effects:
+  deposit_discovered:
+    particle: totem
+    particle-amount: 10
+```
+If you are using the redstone particle, you can also define the color of the spawned particles using the `particle-color` property. Here's an example using the redstone particle.
+```yml
+effects:
+  deposit_discovered:
+    particle: redstone
+    particle-amount: 10
+    particle-color:
+      r: 204
+      g: 0
+      b: 0
+    particle-size: 1
+    particle-pattern: center
+```
+
+**Key** | **Description** | **Type** | **Default**
+--- | ----------- | ---- | -------
+`particle` | The particle that should be displayed. A list of particles can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Particle.html). | String | None
+`particle-amount` | The amount of particles that should be spawned. (Multiplied when `particle-pattern` is set to borders). | Integer | 5
+`particle-color` | The color of the spawned particles defined by 3 sub-properties (r,g and b) (**only supported by redstone!**) | Section with integer properties (r, g and b) | 0
+`particle-size` | The size of the spawned particles (**only supported by redstone!**) | Float | 1
+`particle-pattern` | The pattern in which the particles are spawned. | Pattern (center or border) | center
+
 ##### Supported events
 This list contains all supported events. The names used in the configuration are **not** case sensitive.
 
