@@ -27,6 +27,10 @@ reloadingConfig: "&2Reloading configuration..."
 reloadingRegionConfigurations: "&2Reloading region-configurations..."
 reloadedRegionConfigurations: "&2Loaded %count% region-specific configurations"
 depositDiscovered: "&2You've discovered an &e%material%&2 deposit!"
+depositSizes:
+      small: small
+      medium: medium
+      large: large
 ```
 
 ## Materials
