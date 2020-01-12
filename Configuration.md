@@ -26,7 +26,7 @@ regionNotFound: "&cNo region found at your position!"
 reloadingConfig: "&2Reloading configuration..."
 reloadingRegionConfigurations: "&2Reloading region-configurations..."
 reloadedRegionConfigurations: "&2Loaded %count% region-specific configurations"
-depositDiscovered: "&2You've discovered an &e%material%&2 deposit!"
+depositDiscovered: "&2You've discovered a %size% &e%material%&2 deposit!"
 depositSizes:
       small: "small"
       medium: "medium"
