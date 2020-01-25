@@ -158,7 +158,7 @@ Name | Description
 ---- | -----------
 `DEPOSIT_DISCOVERED` | This event is triggered when a player discovered a [rich-deposit](#rich-deposits).
 
-#### Provide experience for mined blocks
+#### Give experience for mined blocks
 You can add two different types of experience to a material. One being `experience` and the other one being `rich-experience` as you might have already guessed, the first one sets the amont of `experience` a player can earn by mining a certain material while the `rich-experience` sets the value of the experience that is earned from materials that were spawned by a deposit. Below you can find a basic example. Keep in mind, that the first time a mineral is mined is also the point in time in which the rich-amount get's drawn. Both settings support ranges between integers.
 ```yml
 coal_ore:
