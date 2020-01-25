@@ -170,4 +170,4 @@ coal_ore:
     rich-amount: 1-4
     rich-experience: 1-2
 ```
-This definition describes a coal ore that gives between 1 and 3 experience-points when mined from a common material and 1-2 experience-points when mined from a deposit.
+This definition describes a coal ore that gives between 1 and 3 experience-points when mined from a common material and 1-2 experience-points when mined from a deposit. By default orbs with the given amounts of experience are spawned at the mined blocks. If you want to give the experience to the player directly, you can use the setting `experience.spawnOrbs` in the plugins `config.yml` to do so.
