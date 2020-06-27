@@ -31,6 +31,11 @@ depositSizes:
       small: "small"
       medium: "medium"
       large: "large"
+announcements:
+      opening: "&2The mines are open!"
+      closing: "&cThe mines are now closed. Come back tomorrow!"
+minesClosed: "&cThe mines are closed come back later."
+error: "&cAn error occurred: %error%"
 ```
 
 ## Materials
