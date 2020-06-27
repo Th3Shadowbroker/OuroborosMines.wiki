@@ -43,7 +43,7 @@ At the top you can see a setting named `inherit`, which is used to enable/disabl
 
 ### Additional configuration
 If you have [opening hours](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Configuration#opening-hours) configured, you can also override specific messages, that are normally defined in your `config.yml`. Just add this to your region's config file:
-```
+```yaml
 chat:
   messages:
     announcements:
