@@ -83,6 +83,22 @@ materials:
 ```
 
 ### Additional customizations
+
+#### Auto pickup
+Auto pickup is a global feature that was added with the clan-update.
+When set to true, all items a player gathers will be directly transferred to the inventory.
+However, if the players' inventory is full, the mined blocks will drop as usual.
+For obvious reasons this feature is set globally in the `config.yml` file and **applies to all mines**.
+
+_Auto pickup in config.yml_
+```yaml
+# Drop related settings
+#
+# autoPickup: When set to true all mined items will be directly added to the players inventory.
+#
+autoPickup: false
+```
+
 #### Randomizing cooldowns:
 Cooldowns can be randomized. Just use a range as cooldown. A cooldown with the value of "10-60" will generate
 a random cooldown between ten and 60 seconds.
