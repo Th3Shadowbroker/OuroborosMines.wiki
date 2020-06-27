@@ -40,3 +40,14 @@ materials:
 
 ```
 At the top you can see a setting named `inherit`, which is used to enable/disable the inheritance from the default configuration, which means, that if `inherit` is set to `true`, everything that is not explicitly overwritten or specified in the region-configuration, will be inherited exactly as it's set in `config.yml`. For more detailed information on the material-settings, have a look at the [configuration](./configuration) page.
+
+### Additional configuration
+If you have [opening hours](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Configuration#opening-hours) configured, you can also override specific messages, that are normally defined in your `config.yml`. Just add this to your region's config file:
+```
+chat:
+  messages:
+    announcements:
+      opening: "&2The mines are open!"
+      closing: "&cThe mines are now closed. Come back tomorrow!"
+    minesClosed: "&cThe mines are closed come back later."
+```
