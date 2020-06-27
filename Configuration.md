@@ -85,17 +85,13 @@ materials:
 ### Additional customizations
 
 #### Auto pickup
-Auto pickup is a global feature that was added with the clan-update.
+Auto pickup is a global feature that was added with the clan-update (1.7.0).
 When set to true, all items a player gathers will be directly transferred to the inventory.
 However, if the players' inventory is full, the mined blocks will drop as usual.
 For obvious reasons this feature is set globally in the `config.yml` file and **applies to all mines**.
 
 _Auto pickup in config.yml_
 ```yaml
-# Drop related settings
-#
-# autoPickup: When set to true all mined items will be directly added to the players inventory.
-#
 autoPickup: false
 ```
 
@@ -192,3 +188,46 @@ coal_ore:
     rich-experience: 1-2
 ```
 This definition describes a coal ore that gives between 1 and 3 experience-points when mined from a common material and 1-2 experience-points when mined from a deposit. By default orbs with the given amounts of experience are spawned at the mined blocks. If you want to give the experience to the player directly, you can use the setting `experience.spawnOrbs` in the plugins `config.yml` to do so.
+
+#### Opening hours
+Opening hours are a feature, that was first introduced with the clan-update (1.7.0).
+This feature offers a way to allow your players to mine at specific times and is **only available on a regional level!**
+This means, that this feature is only a available if you've created a [region configuration](/Th3Shadowbroker/OuroborosMines/wiki/Region-configuration) before. To keep regional configuration files as clean as possible, the `openingHours` sections is not copied by default, as it also is part of the more advanced functions of OuroborosMines. However, opening-hours can be inherited from the preset contained in `config.yml`.
+The opening hours can be configured as follows:
+```yaml
+openingHours:
+  enabled: false
+  time: 0-12000
+  realtime: 11:00-16:00
+  announcements:
+    opening: true
+    closing: true
+    worlds:
+      - world
+```
+Let me explain how it works. The `time` setting defines the opening-hours of the mine in ticks. Ticks are a Minecraft specific time unit. You can learn more about that [here](https://minecraft.gamepedia.com/Day-night_cycle). However, if the setting `realtime` is set, `time` will be ignored and can be removed from the configuration without any problems. If you want to use **realtime timespans**, make sure to **use the 24h time-format**. One difference here, is that `realtime` also supports multiple timespans. If you want to open your mines twice a day, you can do something like this:
+```yaml
+realtime: 
+  - 8:00-12:00
+  - 14:00-18:00
+```
+This example would make the mine open from 8:00 to 12 and from 2PM to 6PM. As you now know how you can configure the opening hours let's get to the `announcements` section, which looks as follows:
+```yaml
+announcements:
+  opening: true
+  closing: true
+  worlds:
+    - world
+```
+Depending if `opening`/`closing` is enabled the `opening`/`closing` will be announced in all worlds listed in the `worlds` section. The `worlds` section is fully optional and can be removed, if you want to broadcast `opening`/`closing` globally. The messages, that are send when a mine opens or closes are defined in your `config.yml` **or** the regions configuration file:
+```yaml
+chat:
+  ...
+  messages:
+    ...
+    announcements:
+      opening: "&2The mines are open!"
+      closing: "&cThe mines are now closed. Come back tomorrow!"
+    minesClosed: "&cThe mines are closed come back later."
+    error: "&cAn error occurred: %error%"
+```
