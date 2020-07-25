@@ -1,0 +1,14 @@
+## PlaceholderAPI support
+Since 1.7.1-SNAPSHOT OuroborosMines supports PlaceholderAPI.
+
+### Available placeholders
+Currently available are the following placeholders:
+- `%ouroborosmines_opening_<world>_<region>%`:
+  - **Alias**: `%ouroborosmines_oh_<world>_<region>%`
+  - **Description**: This placeholder displays a countdown until the mine opens.
+- `%ouroborosmines_name_<world>_<region>%`:
+  - **Alias**: `%ouroborosmines_n_<world>_<region>%`
+  - **Description**: This placeholder displays the name of the specified mine. The name can be configured in the region's configuration file.
+
+### Configuring placeholders
+You can customize the placeholders by editing your `config.yml`
