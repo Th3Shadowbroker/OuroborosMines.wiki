@@ -10,6 +10,7 @@ Currently available are the following placeholders:
 - `%ouroborosmines_name_<world>_<region>%`:
   - **Alias**: `%ouroborosmines_n_<world>_<region>%`
   - **Description**: This placeholder displays the name of the specified mine. The name can be configured in the region's configuration file.
+  - **Customizable**: No. The name of a mines is configured in its configuration file.
 
 ### Configuring placeholders
 You can customize the placeholders by editing your `config.yml`
