@@ -51,3 +51,6 @@ chat:
       closing: "&cThe mines are now closed. Come back tomorrow!"
     minesClosed: "&cThe mines are closed come back later."
 ```
+
+#### Naming mines
+Mines can be named by simply adding the name setting to a region's configuration file. The name of the mine will be used inside the `%ouroborosmines_name_<world>_<region>%` placeholder. If no name is configured, this placeholder falls back to the regions id.
