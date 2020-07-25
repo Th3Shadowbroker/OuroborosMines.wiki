@@ -231,3 +231,12 @@ chat:
     minesClosed: "&cThe mines are closed come back later."
     ...
 ```
+
+#### Placeholders
+You can customize OuroborosMine's placeholders. For example: The `opening` placeholder can be customized as shown below. `format` defines the format of the countdown and `open` contains the message that is shown as long as the the mine is opened. You can learn more about the placeholders on [their wiki page](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Placeholders).
+```yaml
+placeholders:
+  openingHours:
+    format: '%h%:%m%:%s%'
+    open: Now!
+```
