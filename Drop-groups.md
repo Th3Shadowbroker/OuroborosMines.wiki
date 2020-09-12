@@ -1,7 +1,7 @@
 _**Drop groups are an experimental feature only available in 1.7.1-SNAPSHOT-EXPERIMENTAL!**_
 
 Drop groups are a new feature, that provides you with new customization options!
-Drop groups are item collections, that can be assigned to [material definitions](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Configuration#materials) and define a blocks dropping behaviour, as well as the drops themselves. Drop groups are defined in drops.yml.
+Drop groups are item collections, that can be assigned to [material definitions](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Configuration#materials) and define a blocks dropping behaviour, as well as the drops themselves. Drop groups are defined in `drops.yml`.
 
 ## Defining drop groups
 Defining drop groups is easy! You could write down each item stack by hand, but there's a much easier way to do it. You can generate a droup-group, by creating a chest, which contains all items that should be added to the group. Once the chest is setup, you only need to type `/om dropgroup <group name>`, followed by a right-click on the chest (**You can cancel the process at any time, by typing `/om dropgroup`**). This process will create a new drop group within your `drops.yml`, which looks like this:
