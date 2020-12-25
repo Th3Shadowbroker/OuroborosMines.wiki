@@ -15,7 +15,7 @@ mygroup:
         v: 2578
         type: COAL
 ```
-By default, the [drop mode](#modes) will be set to `multidrop` and the amount and drop-`chance` are set to 1. The **amount value supports ranges** and defines the possible `amount` of items, while the `chance` defines the drop-`chance` in percent (1 = 100%, 0.5 = 50% etc.).
+By default, the [drop mode](#modes) will be set to `multidrop` and the amount and drop-`chance` are set to 1. The **amount value supports ranges** and defines the possible `amount` of items, while the `chance` defines the drop-`chance` in decimal percentage (1 = 100%, 0.5 = 50% etc.).
 
 ## Assigning drop groups
 Drop groups are assigned on a material level. Go to your [material definition](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Configuration#materials) and add the option `dropGroup`, with the name of the drop group as its value. In the end it should look like this:
