@@ -20,7 +20,7 @@ By default, the [drop mode](#modes) will be set to `multidrop` and the amount an
 ### Execute commands
 **_This feature is only available in the 1.9.3 dev build and has not been implemented into any releases yet._**
 
-If you want to execute commands instead of giving items you can easily do so by using the `commands` property **instead** of the `item` property as show in this example:
+If you want to execute commands instead of giving items, you can easily do so by using the `commands` property **instead** of the `item` property as show in this example:
 
 _Execute a single command:_
 ```yaml
