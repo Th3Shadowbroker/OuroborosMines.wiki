@@ -17,6 +17,28 @@ mygroup:
 ```
 By default, the [drop mode](#modes) will be set to `multidrop` and the amount and drop-`chance` are set to 1. The **amount value supports ranges** and defines the possible `amount` of items, while the `chance` defines the drop-`chance` in decimal percentage (1 = 100%, 0.5 = 50% etc.).
 
+### Execute commands
+**_This feature is only available in the 1.9.3 dev build and has not been implemented into any releases yet._**
+
+If you want to execute commands instead of giving items you can easily do so by using the `commands` property **instead** of the `item` property as show in this example:
+
+_Execute a single command:_
+```yaml
+somedrop:
+      chance: 0.5
+      commands: 'say You shall not pass!'
+```
+
+_Execute multiple commands:_
+```yaml
+somedrop:
+      chance: 0.5
+      commands: 
+        - 'say Hello there!'
+        - 'say General Kenobi!'
+```
+Both examples are executed with a chance of 50% with the first example executing only 1 and the second executing 2 commands.
+
 ## Assigning drop groups
 Drop groups are assigned on a material level. Go to your [material definition](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Configuration#materials) and add the option `dropGroup`, with the name of the drop group as its value. In the end it should look like this:
 ```yaml
