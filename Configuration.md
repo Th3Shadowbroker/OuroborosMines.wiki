@@ -89,7 +89,11 @@ Auto pickup is a global feature that was added with the clan-update (1.7.0).
 When set to true, all items a player gathers will be directly transferred to the inventory.
 However, if the players' inventory is full, the mined blocks will drop as usual.
 For obvious reasons this feature is set globally in the `config.yml` file and **applies to all mines**.
-If you want to apply `autoPickup` to specific players only, you can give them a [specific permission](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Permissions#note-on-ouroborosminesautopickup).
+
+
+> **The following feature is only available in the 1.9.3 dev build and has not been implemented into any releases yet:**
+>
+> If you want to apply `autoPickup` to specific players only, you can give them a [specific permission](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Permissions#note-on-ouroborosminesautopickup).
 
 _Auto pickup in config.yml_
 ```yaml
