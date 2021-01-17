@@ -6,6 +6,7 @@ Defining drop groups is easy! You could write down each item stack by hand, but 
 ```yaml
 mygroup:
   multidrop: true
+  override: true
   drops:
     '0':
       chance: 1.0
@@ -16,6 +17,9 @@ mygroup:
         type: COAL
 ```
 By default, the [drop mode](#modes) will be set to `multidrop` and the amount and drop-`chance` are set to 1. The **amount value supports ranges** and defines the possible `amount` of items, while the `chance` defines the drop-`chance` in decimal percentage (1 = 100%, 0.5 = 50% etc.).
+
+**_The following feature is only available in the 1.9.3 dev build and has not been implemented into any releases yet._**
+The `override` option allows you to control if the default drops should be overridden or "expanded". The default value is `true`.
 
 ### Execute commands
 **_This feature is only available in the 1.9.3 dev build and has not been implemented into any releases yet._**
