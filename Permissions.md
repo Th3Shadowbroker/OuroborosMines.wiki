@@ -7,4 +7,6 @@
 | - | ouroboros.mines.autopickup | true |
 
 ### Note on ouroboros.mines.autopickup
-Allows a player to auto-pickup drops from blocks. This permission **overrides** the `autoPickup` setting.
+>The following feature is only available in the 1.9.3 dev build and has not been implemented into any releases yet:
+>
+>Allows a player to auto-pickup drops from blocks. This permission **overrides** the `autoPickup` setting.
