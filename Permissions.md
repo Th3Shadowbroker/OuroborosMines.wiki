@@ -4,7 +4,7 @@
 | /om reload | ouroboros.mines.command.reload | op |
 | /om customize | ouroboros.mines.command.customize | op |
 | /om dropgroup | ouroboros.mines.command.dropgroup | op |
-| - | ouroboros.mines.autopickup | true |
+| - | ouroboros.mines.autopickup | false |
 | - | ouroboros.mines.mine | true |
 
 ### Note on ouroboros.mines.autopickup
