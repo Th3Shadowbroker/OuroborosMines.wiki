@@ -81,6 +81,15 @@ materials:
       - stone
     cooldown: 120
 ```
+### Adding custom blocks using ItemsAdder
+OuroborosMines supports [ItemsAdder](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90custom-items-armors-hud-gui-mobs-emoji-blocks-wings-hats-liquids.73355/). You can setup custom blocks with ease as shown in the example below:
+```yaml
+itemsadder:aqua_aura_ore: <-- Material name prefixed by the material's namespace
+    replacements:
+      - air
+    cooldown: 5
+```
+As you can see, a namespace has been added which allows OuroborosMines to identify the material as custom. Now you can start mining custom blocks!
 
 ### Additional customizations
 
