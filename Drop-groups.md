@@ -1,3 +1,5 @@
+> **A new version of this Wiki is available [here](https://docs.th3shadowbroker.org/).**
+
 Drop groups are a new feature (officially implemented in 1.8.0), that provides you with new customization options!
 Drop groups are item collections, that can be assigned to [material definitions](https://github.com/Th3Shadowbroker/OuroborosMines/wiki/Configuration#materials) and define a blocks dropping behaviour, as well as the drops themselves. Drop groups are defined in `drops.yml`.
 
