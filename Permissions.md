@@ -1,3 +1,5 @@
+> **A new version of this Wiki is available [here](https://docs.th3shadowbroker.org/).**
+
 | Command | Permission | Default |
 | ------- | ---------- | ------- |
 | /om | ouroboros.mines.command.info | true |
