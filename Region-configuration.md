@@ -1,3 +1,5 @@
+> **A new version of this Wiki is available [here](https://docs.th3shadowbroker.org/).**
+
 ## What is a region configuration?
 A region-configuration is a configuration that allowes you to customize a single regions cooldowns and materials.
 To create a new region-configuration, you just need to stand within the region you want to customize and type `/om customize`. After using the command a new file within the regions directory (which is located within the plugin's directory) will be generated. This directory uses the world structure of the server, which means, that when you create a new configuration, it will be located in 'OuroborosMines/regions/world/region'.
