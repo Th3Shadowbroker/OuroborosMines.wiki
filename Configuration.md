@@ -1,3 +1,5 @@
+> **A new version of this Wiki is available [here](https://docs.th3shadowbroker.org/).**
+
 This page describes OMs configuration file. When opening the config file for the first time, you might have recognized the header of the configuration file is starting with something like `# OuroborosMinesv1.0.0-SNAPSHOT`. This is just an information on the version of OM that generated the configuration file.
 
 ## Default
