@@ -1,3 +1,5 @@
+> **A new version of this Wiki is available [here](https://docs.th3shadowbroker.org/).**
+
 ## PlaceholderAPI support
 Since 1.7.1-SNAPSHOT OuroborosMines supports PlaceholderAPI.
 
